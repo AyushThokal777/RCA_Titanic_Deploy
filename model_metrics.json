@@ -1,0 +1,42 @@
+{
+  "best_model": "Gradient Boosting (Tuned)",
+  "features": [
+    "Pclass",
+    "Age",
+    "SibSp",
+    "Parch",
+    "Fare",
+    "Sex",
+    "Embarked"
+  ],
+  "train_rows": 712,
+  "test_rows": 179,
+  "total_rows": 891,
+  "gender_submission_rows": 418,
+  "leaderboard": [
+    {
+      "model": "Gradient Boosting (Tuned)",
+      "accuracy": 0.8156,
+      "precision": 0.8214,
+      "recall": 0.6667,
+      "f1": 0.736,
+      "roc_auc": 0.8204
+    },
+    {
+      "model": "Random Forest (Tuned)",
+      "accuracy": 0.8101,
+      "precision": 0.8723,
+      "recall": 0.5942,
+      "f1": 0.7069,
+      "roc_auc": 0.8411
+    },
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.8045,
+      "precision": 0.7931,
+      "recall": 0.6667,
+      "f1": 0.7244,
+      "roc_auc": 0.8437
+    }
+  ]
+}
