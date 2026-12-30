@@ -219,6 +219,6 @@ with st.sidebar:
         "- **Target:** `Survived` (`0` = No, `1` = Yes)\n"
         "- **Training Dataset:** `titanic_train.csv` (891 records)\n"
         "- **Submission File:** `gender_submission.csv` (418 records)\n\n"
-        "Update the repository link in `README.md` after pushing to GitHub and "
-        "deploying to Streamlit Community Cloud."
+        "Source code & deployment guide: "
+        "[AyushThokal777/RCA_Titanic_Deploy](https://github.com/AyushThokal777/RCA_Titanic_Deploy)"
     )

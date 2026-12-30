@@ -1,14 +1,14 @@
 # 🚢 Titanic Survival Prediction App
 
-[![Streamlit App](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://<your-app-subdomain>.streamlit.app/)
-[![GitHub Repo](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/<your-github-username>/<your-repo-name>)
+[![Streamlit App](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://rca-titanic-deploy.streamlit.app/)
+[![GitHub Repo](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AyushThokal777/RCA_Titanic_Deploy)
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg?style=for-the-badge)](LICENSE)
 
 ---
 
 ## 🚀 Live App
 
-- **Streamlit Community Cloud:** `https://<your-app-subdomain>.streamlit.app/` *(update this link once you deploy your GitHub repo on Streamlit Community Cloud)*
+- **Streamlit Community Cloud:** https://rca-titanic-deploy.streamlit.app/
 
 ---
 
@@ -57,8 +57,8 @@ Activity_no_6/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/<your-github-username>/<your-repo-name>.git
-   cd <your-repo-name>
+   git clone https://github.com/AyushThokal777/RCA_Titanic_Deploy.git
+   cd RCA_Titanic_Deploy
    ```
 
 2. **Install dependencies**
@@ -85,13 +85,13 @@ Activity_no_6/
    git add .
    git commit -m "feat: add Titanic survival prediction Streamlit app"
    git branch -M main
-   git remote add origin https://github.com/<your-github-username>/<your-repo-name>.git
+   git remote add origin https://github.com/AyushThokal777/RCA_Titanic_Deploy.git
    git push -u origin main
    ```
 2. Open [share.streamlit.io](https://share.streamlit.io/) and sign in with GitHub.
 3. Click **Create app** → **Yup, I have an app**.
 4. Select:
-   - **Repository:** `<your-github-username>/<your-repo-name>`
+   - **Repository:** `AyushThokal777/RCA_Titanic_Deploy`
    - **Branch:** `main`
    - **Main file path:** `app.py`
 5. Click **Deploy!** — Streamlit Community Cloud automatically installs `requirements.txt`, applies `.streamlit/config.toml`, and launches your app.

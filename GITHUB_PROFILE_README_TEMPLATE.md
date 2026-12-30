@@ -1,6 +1,6 @@
 <!--
   Copy the contents below into your special GitHub Profile Repository:
-  https://github.com/<your-github-username>/<your-github-username>/blob/main/README.md
+  https://github.com/AyushThokal777/AyushThokal777/blob/main/README.md
   Replace every <placeholder> with your own details.
 -->
 
@@ -15,7 +15,7 @@ Building interpretable machine learning pipelines and interactive web applicatio
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/<your-linkedin-handle>)
 [![Streamlit App](https://img.shields.io/badge/Live_Demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://<your-app-subdomain>.streamlit.app/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:<your-email@example.com>)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/<your-github-username>)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AyushThokal777)
 
 </div>
 
@@ -33,9 +33,9 @@ Building interpretable machine learning pipelines and interactive web applicatio
 
 | Domain | Project | Stack | Engineering Highlights |
 | :--- | :--- | :--- | :--- |
-| **Tabular ML & Deployment** | **[Titanic Survival Prediction](https://github.com/<your-github-username>/<your-repo-name>)** | `Python`, `scikit-learn`, `Streamlit`, `pandas` | Benchmarked Logistic Regression, Random Forest, and Gradient Boosting pipelines; deployed interactive predictor with fallback training and probability bars. |
-| **Data Analysis** | **[<Project 2 Name>](https://github.com/<your-github-username>/<project-2>)** | `Python`, `pandas`, `matplotlib` | Add your 1-line engineering highlight and measurable outcome here. |
-| **Deep Learning / AI** | **[<Project 3 Name>](https://github.com/<your-github-username>/<project-3>)** | `Python`, `PyTorch` / `LangChain` | Add your 1-line engineering highlight and measurable outcome here. |
+| **Tabular ML & Deployment** | **[Titanic Survival Prediction](https://github.com/AyushThokal777/RCA_Titanic_Deploy)** | `Python`, `scikit-learn`, `Streamlit`, `pandas` | Benchmarked Logistic Regression, Random Forest, and Gradient Boosting pipelines; deployed interactive predictor with fallback training and probability bars. |
+| **Data Analysis** | **[<Project 2 Name>](https://github.com/AyushThokal777/<project-2>)** | `Python`, `pandas`, `matplotlib` | Add your 1-line engineering highlight and measurable outcome here. |
+| **Deep Learning / AI** | **[<Project 3 Name>](https://github.com/AyushThokal777/<project-3>)** | `Python`, `PyTorch` / `LangChain` | Add your 1-line engineering highlight and measurable outcome here. |
 
 ---
 
@@ -60,11 +60,11 @@ Building interpretable machine learning pipelines and interactive web applicatio
 
 <div align="center">
 
-![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=<your-github-username>&theme=default)
+![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AyushThokal777&theme=default)
 
-![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=<your-github-username>&theme=default)
-![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=<your-github-username>&theme=default)
+![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AyushThokal777&theme=default)
+![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AyushThokal777&theme=default)
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=<your-github-username>&theme=default)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com?user=AyushThokal777&theme=default)](https://git.io/streak-stats)
 
 </div>
